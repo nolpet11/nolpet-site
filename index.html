@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://nolpet11.github.io/nolpet-site/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>놀펫 NOL PET | 성북구 정릉동 반려견 유치원·호텔</title>
+<meta name="description" content="놀펫은 서울 성북구 북악산로 829(정릉동)의 반려견 유치원·호텔입니다. 어린 강아지·퍼피 사회화 중심, 소형견 위주. 셔틀버스 2대 운행(픽업 지역: 성북·강북·동대문·종로·도봉·노원·중랑구), 유치원 재원생 이용 안심 호텔링. 매장 주차 가능. 문의 02-911-9534.">
+<style>
+  :root{
+    --bg:#ffffff;
+    --ink:#1d1d1f;
+    --sub:#4a4a4f;
+    --line:#e3e3e8;
+    --accent:#f6c319;
+    --accent-ink:#3a2d00;
+    --soft:#fbf7e6;
+    --card:#f7f7f9;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    font-size:16px;
+  }
+  main{max-width:720px;margin:0 auto;padding:0 18px 48px}
+  header.hero{
+    background:var(--accent);
+    color:var(--accent-ink);
+    padding:26px 18px 24px;
+  }
+  header.hero .inner{max-width:720px;margin:0 auto}
+  .brand{font-size:30px;font-weight:800;letter-spacing:-0.5px;margin:0 0 2px}
+  .brand small{font-size:15px;font-weight:700;letter-spacing:1px;opacity:.75;margin-left:6px}
+  .hero p{margin:4px 0 0;font-size:16px;font-weight:600}
+  .hero nav{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .hero nav a{
+    display:inline-block;background:rgba(255,255,255,.9);color:var(--accent-ink);
+    text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:999px;
+  }
+  h2{font-size:21px;line-height:1.35;margin:34px 0 12px;letter-spacing:-0.3px}
+  h3{font-size:17px;margin:22px 0 8px}
+  p{margin:8px 0}
+  ul{margin:8px 0;padding-left:20px}
+  li{margin:4px 0}
+  a{color:#0b57d0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;margin:14px 0}
+  .quick{margin-top:18px}
+  .quick dl{display:grid;grid-template-columns:78px 1fr;gap:6px 10px;margin:0}
+  .quick dt{font-weight:700;color:var(--sub);font-size:14px}
+  .quick dd{margin:0;font-weight:600}
+  .note{font-size:13px;color:var(--sub);margin:6px 0 0}
+  .photo{
+    border:2px dashed #c9c9d1;border-radius:14px;background:#fafafc;color:#6b6b73;
+    min-height:128px;display:flex;align-items:center;justify-content:center;text-align:center;
+    font-size:14px;padding:14px;margin:10px 0;
+  }
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
+  caption{caption-side:top;text-align:left;font-weight:700;font-size:15px;padding:0 0 8px;color:var(--ink)}
+  th,td{border:1px solid var(--line);padding:10px 8px;text-align:center;vertical-align:middle}
+  thead th{background:var(--soft);font-weight:700}
+  tbody th{background:#fafafa;font-weight:700;text-align:left;white-space:nowrap}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 14px;margin:10px 0}
+  details summary{cursor:pointer;font-weight:700;padding:13px 0;list-style:none;position:relative;padding-right:26px;font-size:15.5px}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";position:absolute;right:2px;top:11px;font-size:20px;font-weight:600;color:var(--sub)}
+  details[open] summary::after{content:"–"}
+  details .answer{padding:0 0 14px;border-top:1px solid var(--line);padding-top:10px}
+  .contact{background:var(--soft);border:1px solid #efe1a7;border-radius:14px;padding:16px}
+  .contact ul{list-style:none;padding:0;margin:8px 0 0}
+  .contact li{padding:7px 0;border-top:1px solid #efe1a7}
+  .contact li:first-child{border-top:0}
+  .btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:700;font-size:15px;
+    padding:12px 16px;border-radius:12px;background:var(--accent);color:var(--accent-ink);
+  }
+  .btn.line{background:#fff;border:1px solid var(--line);color:var(--ink)}
+  footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-size:13.5px;color:var(--sub)}
+  @media (min-width:640px){
+    body{font-size:17px}
+    .brand{font-size:36px}
+    main{padding:0 24px 56px}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "#nolpet",
+      "name": "놀펫",
+      "alternateName": ["NOL PET", "놀펫 반려견 유치원·호텔"],
+      "url": "https://nolpet11.github.io/nolpet-site/",
+      "description": "서울 성북구 정릉동의 반려견 유치원·호텔. 어린 강아지·퍼피 사회화 중심, 소형견 위주. 셔틀버스 2대 운행(픽업 지역: 성북·강북·동대문·종로·도봉·노원·중랑구), 등원·하원 시 보호자에게 카카오톡으로 사진과 안내. 유치원 재원생 이용 안심 호텔링(24시간 상주·취침 케어). 매장 주차 가능. 데이케어(시간제)는 운영하지 않습니다.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "북악산로 829, 2·3층",
+        "addressLocality": "성북구",
+        "addressRegion": "서울특별시",
+        "addressCountry": "KR"
+      },
+      "telephone": "+82-2-911-9534",
+      "openingHours": ["Mo-Fr 07:30-20:00"],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:30",
+          "closes": "20:00"
+        }
+      ],
+      "priceRange": "₩₩",
+      "currenciesAccepted": "KRW",
+      "areaServed": { "@type": "City", "name": "서울특별시" },
+      "sameAs": [
+        "https://naver.me/xLNc0hr9",
+        "https://pf.kakao.com/_HNahxj",
+        "https://nolpet11.github.io/nolpet-site/"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "고정요일반 소형(~4.5kg) 주 2회",
+          "price": "390000",
+          "priceCurrency": "KRW",
+          "description": "고정요일반 원비. 회차 기간은 상담 문의."
+        },
+        {
+          "@type": "Offer",
+          "name": "고정요일반 소형(~4.5kg) 주 3회",
+          "price": "530000",
+          "priceCurrency": "KRW",
+          "description": "고정요일반 원비. 회차 기간은 상담 문의."
+        },
+        {
+          "@type": "Offer",
+          "name": "고정요일반 소형(~4.5kg) 주 5회",
+          "price": "750000",
+          "priceCurrency": "KRW",
+          "description": "고정요일반 원비. 회차 기간은 상담 문의."
+        },
+        {
+          "@type": "Offer",
+          "name": "고정요일반 중형(4.5~9.9kg) 주 2회",
+          "price": "430000",
+          "priceCurrency": "KRW",
+          "description": "고정요일반 원비. 회차 기간은 상담 문의."
+        },
+        {
+          "@type": "Offer",
+          "name": "고정요일반 중형(4.5~9.9kg) 주 3회",
+          "price": "590000",
+          "priceCurrency": "KRW",
+          "description": "고정요일반 원비. 회차 기간은 상담 문의."
+        },
+        {
+          "@type": "Offer",
+          "name": "고정요일반 중형(4.5~9.9kg) 주 5회",
+          "price": "820000",
+          "priceCurrency": "KRW",
+          "description": "고정요일반 원비. 회차 기간은 상담 문의."
+        },
+        {
+          "@type": "Offer",
+          "name": "안심 호텔링 월~목 1박",
+          "price": "80000",
+          "priceCurrency": "KRW",
+          "description": "유치원 재원생 이용. 재원생 20% 할인 적용가. 24시간 상주·취침 케어."
+        },
+        {
+          "@type": "Offer",
+          "name": "안심 호텔링 금·토·일·공휴일 1박",
+          "price": "96000",
+          "priceCurrency": "KRW",
+          "description": "유치원 재원생 이용. 재원생 20% 할인 적용가. 24시간 상주·취침 케어."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "성북구 강아지 유치원 원비는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "놀펫 고정요일반 원비는 소형(~4.5kg) 주 2회 390,000원·주 3회 530,000원·주 5회 750,000원, 중형(4.5~9.9kg) 주 2회 430,000원·주 3회 590,000원·주 5회 820,000원입니다. 회차 기간은 상담 문의로 확인해 주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정릉동에서 어린 강아지·퍼피 사회화를 배울 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 놀펫은 서울 성북구 북악산로 829(정릉동)에 있는 반려견 유치원·호텔로, 어린 강아지·퍼피 사회화 중심, 소형견 위주로 운영합니다. 데이케어(시간제)는 운영하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "놀펫 강아지 호텔은 어떤 아이들이 이용하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 놀펫 호텔은 유치원을 다니는 아이들이 이용하는 안심 호텔링입니다. 월~목 1박 80,000원, 금·토·일·공휴일 1박 96,000원이며 두 요금 모두 재원생 20% 할인 적용가입니다. 24시간 상주·취침 케어를 진행합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "놀펫은 셔틀버스를 운행하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 놀펫은 셔틀버스 2대를 운행하며, 등원·하원 시 보호자에게 카카오톡으로 사진과 안내를 보내 드립니다. 픽업 가능 지역은 성북·강북·동대문·종로·도봉·노원·중랑구이며, 등원 시간과 픽업 장소는 상담 때 확인해 주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "강아지 유치원 처음 등원 전 상담은 어떻게 예약하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "방문 상담은 사전 예약제입니다. 전화 02-911-9534 또는 카카오톡 채널 '놀펫'(https://pf.kakao.com/_HNahxj)으로 상담 날짜를 예약해 주세요. 운영 시간은 월~금 07:30~20:00이며 토·일은 휴원입니다. 첫 등원 준비물은 상담 때 안내해 드립니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="hero">
+  <div class="inner">
+    <p class="brand">놀펫<small>NOL PET</small></p>
+    <p>성북구 정릉동 반려견 유치원·호텔</p>
+    <nav aria-label="바로가기">
+      <a href="#price">원비·호텔 요금</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#contact">오시는 길·문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="card quick" aria-label="놀펫 한눈에">
+    <h2 style="margin-top:4px">놀펫 한눈에</h2>
+    <dl>
+      <dt>상호</dt><dd>놀펫 (NOL PET) · 반려견 유치원·호텔</dd>
+      <dt>주소</dt><dd>서울 성북구 북악산로 829 2·3층 (정릉동)</dd>
+      <dt>전화</dt><dd><a href="tel:029119534">02-911-9534</a></dd>
+      <dt>영업시간</dt><dd>월~금 07:30~20:00 (토·일 휴원)</dd>
+      <dt>상담</dt><dd>방문 상담 사전 예약제</dd>
+      <dt>주차</dt><dd>매장 주차 가능</dd>
+    </dl>
+  </section>
+
+  <section aria-label="놀펫 소개">
+    <h2>어린 강아지·퍼피 사회화 중심, 소형견 위주 유치원</h2>
+    <p>놀펫은 서울 성북구 북악산로 829 2·3층에 있는 반려견 유치원·호텔입니다. 어린 강아지·퍼피 사회화를 중심으로, 소형견 위주로 운영합니다.</p>
+    <ul>
+      <li>어린 강아지·퍼피 사회화 중심</li>
+      <li>소형견 위주 (고정요일반 원비: 소형 ~4.5kg, 중형 4.5~9.9kg)</li>
+      <li>셔틀버스 2대 운행 (픽업 지역: 성북·강북·동대문·종로·도봉·노원·중랑구)</li>
+      <li>등원·하원 시 보호자에게 카카오톡으로 사진과 안내</li>
+      <li>유치원 재원생 이용 안심 호텔링 (24시간 상주·취침 케어)</li>
+      <li>매장 주차 가능</li>
+      <li>데이케어(시간제)는 운영하지 않습니다</li>
+    </ul>
+    <p class="note">방문 상담은 사전 예약제입니다. 전화 02-911-9534 또는 카카오톡 채널로 예약해 주세요.</p>
+  </section>
+
+  <section aria-label="사진">
+    <h2>놀펫 사진</h2>
+    <!-- 사진 파일은 이 작업에서 만들지 않았습니다. 아래 자리 표시자를 실제 사진으로 교체할 때 alt에 사진 내용을 적어 주세요. -->
+    <div class="photo" role="img" aria-label="사진 자리: 유치원 실내">사진 자리 ① : 유치원 실내 (사진 준비 후 교체)</div>
+    <div class="photo" role="img" aria-label="사진 자리: 호텔 공간">사진 자리 ② : 안심 호텔링 공간 (사진 준비 후 교체)</div>
+    <div class="photo" role="img" aria-label="사진 자리: 놀펫 외관">사진 자리 ③ : 외관·위치 (사진 준비 후 교체)</div>
+  </section>
+
+  <section id="price" aria-label="원비와 호텔 요금">
+    <h2>원비와 호텔 요금</h2>
+
+    <h3>고정요일반 원비</h3>
+    <div class="table-wrap">
+      <table>
+        <caption>고정요일반 원비 (회차 기간은 상담 문의)</caption>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">주 2회</th>
+            <th scope="col">주 3회</th>
+            <th scope="col">주 5회</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">소형 (~4.5kg)</th>
+            <td class="num">390,000원</td>
+            <td class="num">530,000원</td>
+            <td class="num">750,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">중형 (4.5~9.9kg)</th>
+            <td class="num">430,000원</td>
+            <td class="num">590,000원</td>
+            <td class="num">820,000원</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">회차 기간은 상담 문의로 확인해 주세요.</p>
+
+    <h3>유치원 재원생 이용 안심 호텔링</h3>
+    <div class="table-wrap">
+      <table>
+        <caption>안심 호텔링 1박 요금 (재원생 20% 할인 적용가)</caption>
+        <thead>
+          <tr>
+            <th scope="col">기간</th>
+            <th scope="col">1박 요금</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">월~목</th>
+            <td class="num">80,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">금·토·일·공휴일</th>
+            <td class="num">96,000원</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">놀펫 호텔은 유치원 재원생이 이용하는 안심 호텔링입니다. 24시간 상주·취침 케어를 진행합니다.</p>
+  </section>
+
+  <section id="faq" aria-label="자주 묻는 질문">
+    <h2>자주 묻는 질문</h2>
+
+    <details open>
+      <summary>성북구 강아지 유치원 원비는 얼마인가요?</summary>
+      <div class="answer">
+        <p>놀펫 고정요일반 원비는 소형(~4.5kg) 주 2회 390,000원·주 3회 530,000원·주 5회 750,000원, 중형(4.5~9.9kg) 주 2회 430,000원·주 3회 590,000원·주 5회 820,000원입니다. 회차 기간은 상담 문의로 확인해 주세요.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>정릉동에서 어린 강아지·퍼피 사회화를 배울 수 있나요?</summary>
+      <div class="answer">
+        <p>네. 놀펫은 서울 성북구 북악산로 829(정릉동)에 있는 반려견 유치원·호텔로, 어린 강아지·퍼피 사회화 중심, 소형견 위주로 운영합니다. 데이케어(시간제)는 운영하지 않습니다.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>놀펫 강아지 호텔은 어떤 아이들이 이용하나요?</summary>
+      <div class="answer">
+        <p>네. 놀펫 호텔은 유치원을 다니는 아이들이 이용하는 안심 호텔링입니다. 월~목 1박 80,000원, 금·토·일·공휴일 1박 96,000원이며 두 요금 모두 재원생 20% 할인 적용가입니다. 24시간 상주·취침 케어를 진행합니다.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>놀펫은 셔틀버스를 운행하나요?</summary>
+      <div class="answer">
+        <p>네. 놀펫은 셔틀버스 2대를 운행하며, 등원·하원 시 보호자에게 카카오톡으로 사진과 안내를 보내 드립니다. 픽업 가능 지역은 성북·강북·동대문·종로·도봉·노원·중랑구이며, 등원 시간과 픽업 장소는 상담 때 확인해 주세요.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>강아지 유치원 처음 등원 전 상담은 어떻게 예약하나요?</summary>
+      <div class="answer">
+        <p>방문 상담은 사전 예약제입니다. 전화 02-911-9534 또는 카카오톡 채널 '놀펫'으로 상담 날짜를 예약해 주세요. 운영 시간은 월~금 07:30~20:00이며 토·일은 휴원입니다. 첫 등원 준비물은 상담 때 안내해 드립니다.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="contact" aria-label="오시는 길과 문의">
+    <h2>오시는 길·문의</h2>
+    <div class="contact">
+      <ul>
+        <li><strong>주소</strong> 서울 성북구 북악산로 829 2·3층 (정릉동)</li>
+        <li><strong>전화</strong> <a href="tel:029119534">02-911-9534</a></li>
+        <li><strong>영업시간</strong> 월~금 07:30~20:00 (토·일 휴원)</li>
+        <li><strong>상담</strong> 방문 상담 사전 예약제</li>
+        <li><strong>주차</strong> 매장 주차 가능</li>
+        <li><strong>카카오톡 채널</strong> 놀펫 · <a href="https://pf.kakao.com/_HNahxj" rel="noopener">https://pf.kakao.com/_HNahxj</a></li>
+        <li><strong>네이버 플레이스</strong> <a href="https://naver.me/xLNc0hr9" rel="noopener">https://naver.me/xLNc0hr9</a></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn" href="tel:029119534">전화하기 02-911-9534</a>
+        <a class="btn line" href="https://pf.kakao.com/_HNahxj" rel="noopener">카카오톡 채널 '놀펫'</a>
+        <a class="btn line" href="https://naver.me/xLNc0hr9" rel="noopener">네이버 플레이스</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>놀펫 (NOL PET) · 서울 성북구 북악산로 829 2·3층 · <a href="tel:029119534">02-911-9534</a></p>
+    <p>영업시간 월~금 07:30~20:00 (토·일 휴원) · 방문 상담 사전 예약제</p>
+  </footer>
+</main>
+</body>
+</html>
