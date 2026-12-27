@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nolpet11.github.io/nolpet-site/sitemap.xml

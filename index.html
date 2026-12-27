@@ -55,10 +55,11 @@
   .quick dd{margin:0;font-weight:600}
   .note{font-size:13px;color:var(--sub);margin:6px 0 0}
   .photo{
-    border:2px dashed #c9c9d1;border-radius:14px;background:#fafafc;color:#6b6b73;
-    min-height:128px;display:flex;align-items:center;justify-content:center;text-align:center;
-    font-size:14px;padding:14px;margin:10px 0;
+    border:1px solid #ececf0;border-radius:14px;background:#fafafc;
+    overflow:hidden;margin:12px 0;
   }
+  .photo img{display:block;width:100%;height:auto;object-fit:cover}
+  .photo figcaption{padding:10px 12px;font-size:13px;color:var(--sub)}
   .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
   table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
   caption{caption-side:top;text-align:left;font-weight:700;font-size:15px;padding:0 0 8px;color:var(--ink)}
@@ -277,10 +278,18 @@
 
   <section aria-label="사진">
     <h2>놀펫 사진</h2>
-    <!-- 사진 파일은 이 작업에서 만들지 않았습니다. 아래 자리 표시자를 실제 사진으로 교체할 때 alt에 사진 내용을 적어 주세요. -->
-    <div class="photo" role="img" aria-label="사진 자리: 유치원 실내">사진 자리 ① : 유치원 실내 (사진 준비 후 교체)</div>
-    <div class="photo" role="img" aria-label="사진 자리: 호텔 공간">사진 자리 ② : 안심 호텔링 공간 (사진 준비 후 교체)</div>
-    <div class="photo" role="img" aria-label="사진 자리: 놀펫 외관">사진 자리 ③ : 외관·위치 (사진 준비 후 교체)</div>
+    <figure class="photo">
+      <img src="indoor.jpg" alt="놀펫 반려견 유치원 실내 놀이방 — 밝은 창가와 놀이기구" loading="lazy">
+      <figcaption>유치원 실내 놀이방</figcaption>
+    </figure>
+    <figure class="photo">
+      <img src="hotel.jpg" alt="놀펫 안심 호텔링 공간 — 개별 휴식 케이지와 안전 펜스" loading="lazy">
+      <figcaption>유치원 재원생 이용 안심 호텔링 공간</figcaption>
+    </figure>
+    <figure class="photo">
+      <img src="rooftop.jpg" alt="놀펫 하늘운동장 — 인조잔디 야외 놀이 공간" loading="lazy">
+      <figcaption>하늘운동장 (인조잔디 야외 공간)</figcaption>
+    </figure>
   </section>
 
   <section id="price" aria-label="원비와 호텔 요금">
